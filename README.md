@@ -1,3 +1,14 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-banner.svg" alt="RatLabs · RatForge" width="100%"></a>
+
+![javascript](https://img.shields.io/badge/javascript-extension-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=javascript&logoColor=39d353)
+![browsers](https://img.shields.io/badge/browsers-zen_%C2%B7_firefox-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+![license](https://img.shields.io/badge/license-MIT-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 # RatForge
 ![image](https://github.com/labrat-0/RatForge/blob/main/icons/icon_192x192.png)
 <div align="center">
@@ -194,3 +205,13 @@ MIT. See [LICENSE](LICENSE).
 
 - Website: [ratlabs.tech](https://ratlabs.tech)
 - GitHub: [@labrat-0](https://github.com/labrat-0)
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-footer.svg" alt="I am rising to do the work of a human being. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
