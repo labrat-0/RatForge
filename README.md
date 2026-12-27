@@ -2,10 +2,7 @@
 
 <a href="https://github.com/labrat-0/RatForge"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/hero.svg?v=202612271" alt="RatForge: One image in. Every icon size out." width="100%"></a>
 
-![javascript](https://img.shields.io/badge/javascript-extension-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=javascript&logoColor=edf3fb)
-![browsers](https://img.shields.io/badge/browsers-zen_%C2%B7_firefox-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-![license](https://img.shields.io/badge/license-MIT-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/badges.svg?v=1" alt="javascript: extension, browsers: zen · firefox, license: MIT, ratlabs: lab" width="715"></a>
 
 </div>
 
