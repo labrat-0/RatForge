@@ -1,27 +1,32 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · RatForge" width="100%"></a>
+<a href="https://github.com/labrat-0/RatForge"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/hero.svg?v=202612271" alt="RatForge: One image in. Every icon size out." width="100%"></a>
 
-![javascript](https://img.shields.io/badge/javascript-extension-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=javascript&logoColor=7aa2f7)
-![browsers](https://img.shields.io/badge/browsers-zen_%C2%B7_firefox-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
-![license](https://img.shields.io/badge/license-MIT-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
-
-</div>
-
-# RatForge
-![image](https://github.com/labrat-0/RatForge/blob/main/icons/icon_192x192.png)
-<div align="center">
+![javascript](https://img.shields.io/badge/javascript-extension-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=javascript&logoColor=edf3fb)
+![browsers](https://img.shields.io/badge/browsers-zen_%C2%B7_firefox-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
+![license](https://img.shields.io/badge/license-MIT-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
 
 </div>
+
+<h1 align="center">RatForge</h1>
+
+<p align="center"><b>Every icon size your app needs, from a single image.</b></p>
+
+<p align="center">
+<a href="#what-does-it-do"><b>What it does</b></a> ·
+<a href="#features"><b>Features</b></a>
+</p>
+
+---
 
 Browser extension that generates platform-specific icon sets from a single image. Drop in a PNG, select your target platforms, and download a ZIP with every size you need. Runs entirely in-browser -- no uploads, no servers, no API keys. Built for Zen Browser and Firefox.
 
-![image](https://github.com/labrat-0/RatForge/blob/main/icons/ratforge-site.png)
+<p align="center"><img src="icons/ratforge-site.png" alt="RatForge: pick platforms and download the icon set" width="100%"></p>
 
 ## What does it do?
 
-RatScaleZen takes one image and resizes it into the exact icon dimensions required by each platform -- Android, iOS, Windows, macOS, Chrome, Firefox, and PWA. Output is a ZIP file organized into platform subfolders, each containing only the sizes that platform needs.
+RatForge takes one image and resizes it into the exact icon dimensions required by each platform -- Android, iOS, Windows, macOS, Chrome, Firefox, and PWA. Output is a ZIP file organized into platform subfolders, each containing only the sizes that platform needs.
 
 No build tools, no CLI, no dependencies to install. Click the extension icon, drop an image, pick your platforms, download.
 
@@ -210,7 +215,7 @@ MIT. See [LICENSE](LICENSE).
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-footer.svg?v=202611290858" alt="I am rising to do the work of a human being. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-footer.svg?v=202612271" alt="I am rising to do the work of a human being. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
