@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/labrat-0/RatForge"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/hero.svg?v=202612271" alt="RatForge: One image in. Every icon size out." width="100%"></a>
+<a href="https://github.com/labrat-0/RatForge"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatForge@e53879c10fb6ea685808a15deb035063310d1a15/.github/hero.svg" alt="RatForge: One image in. Every icon size out." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/badges.svg?v=1" alt="javascript: extension, browsers: zen · firefox, license: MIT, ratlabs: lab" width="715"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatForge@e53879c10fb6ea685808a15deb035063310d1a15/.github/badges.svg" alt="javascript: extension, browsers: zen · firefox, license: MIT, ratlabs: lab" width="715"></a>
 
 </div>
 
@@ -212,7 +212,7 @@ MIT. See [LICENSE](LICENSE).
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatForge/main/.github/ratlabs-footer.svg?v=202612271" alt="I am rising to do the work of a human being. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatForge@e53879c10fb6ea685808a15deb035063310d1a15/.github/ratlabs-footer.svg" alt="I am rising to do the work of a human being. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
